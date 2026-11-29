@@ -1,0 +1,730 @@
+[
+  {
+    "teamId": null,
+    "name": "HCMUS-NoMercy",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science, VNU-HCM"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUS-StarterTrio",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science, VNU-HCM"
+  },
+  {
+    "teamId": null,
+    "name": "Infinitesimal",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "HUST VGA",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUS-Tranquillitatis",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science, VNU-HCM"
+  },
+  {
+    "teamId": null,
+    "name": "NEU. dd if=/dev/random of=/dev/sda",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "National Economics University"
+  },
+  {
+    "teamId": null,
+    "name": "101 Switching Protocols",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "HungHuyDuyFamily",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU Worry King",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "UIT.DKH",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Information Technology - Vietnam National University HCM"
+  },
+  {
+    "teamId": null,
+    "name": "Ma Gaming",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "iceberg",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "405 Method Not Allowed",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "IUH.TheEliteCoconut",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Industrial University of HoChiMinh City"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUS-NguoiTinhMuaDong",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science, VNU-HCM"
+  },
+  {
+    "teamId": null,
+    "name": "PTIT. The Last Error",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Posts and Telecommunications Institute of Technology, HN"
+  },
+  {
+    "teamId": null,
+    "name": "UIT.BDD.BeyondDarkestDimensions",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Information Technology - Vietnam National University HCM"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUS-Integrity",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science, VNU-HCM"
+  },
+  {
+    "teamId": null,
+    "name": "PTIT. Battle Cats",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Posts and Telecommunications Institute of Technology, HN"
+  },
+  {
+    "teamId": null,
+    "name": "521 Web Server Is Down",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "UIT.KNT.PotentialTeam",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Information Technology - Vietnam National University HCM"
+  },
+  {
+    "teamId": null,
+    "name": "UIT.KHQ.TheUnkillableDemonKings",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Information Technology - Vietnam National University HCM"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUS-Placeholder",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science, VNU-HCM"
+  },
+  {
+    "teamId": null,
+    "name": "504 Gateway Timeout ",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "MTA_TheVictalmost",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Military Technical Academy"
+  },
+  {
+    "teamId": null,
+    "name": "302 Found",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "Agemasen",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "PTIT. ThreeSum",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Posts and Telecommunications Institute of Technology, HN"
+  },
+  {
+    "teamId": null,
+    "name": "VinTayj",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "VinUniversity"
+  },
+  {
+    "teamId": null,
+    "name": "UIT.VTS.VinamilkTeaSnack",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Information Technology - Vietnam National University HCM"
+  },
+  {
+    "teamId": null,
+    "name": "UIT.BTC.Bitcon",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Information Technology - Vietnam National University HCM"
+  },
+  {
+    "teamId": null,
+    "name": "202 Accepted",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "BKDN.Fortunati",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science and Technology - The University of Danang"
+  },
+  {
+    "teamId": null,
+    "name": "fami",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "VinEnsure",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "VinUniversity"
+  },
+  {
+    "teamId": null,
+    "name": "BKDN.DSU_HanhTrinhTimBo",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science and Technology - The University of Danang"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU Planche",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "BKDN.PatrickJanes",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science and Technology - The University of Danang"
+  },
+  {
+    "teamId": null,
+    "name": "HUS.HAD",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUT Kaitou Kid",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Technology"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU LastChance",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "CTU.StayHard",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Can Tho University"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUT Chomusuke",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Technology"
+  },
+  {
+    "teamId": null,
+    "name": "PTIT. six seven",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Posts and Telecommunications Institute of Technology, HN"
+  },
+  {
+    "teamId": null,
+    "name": "IUH.AquarFamily",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Industrial University of HoChiMinh City"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUT Penguinness",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Technology"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU HCM Egorithm",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "MTA_VnArmy",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Military Technical Academy"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUT HDD4869",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Technology"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU HCM SRO",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU Galacticos",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUT TDT.VeTinhThuong",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Technology"
+  },
+  {
+    "teamId": null,
+    "name": "BKCypher",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "BKDN.Pioneer",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Science and Technology - The University of Danang"
+  },
+  {
+    "teamId": null,
+    "name": "VKU.myquanggangonlam",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "The University of Danang, Vietnam-Korea University of ICT"
+  },
+  {
+    "teamId": null,
+    "name": "QNU.Omega",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Quynhon University"
+  },
+  {
+    "teamId": null,
+    "name": "BelieveMe",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Saigon University"
+  },
+  {
+    "teamId": null,
+    "name": "PPA_HexGuard",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "People's Police Academy"
+  },
+  {
+    "teamId": null,
+    "name": "MTA_STEALMINDS",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Military Technical Academy"
+  },
+  {
+    "teamId": null,
+    "name": "ONEtoINF",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "People's Security Academy"
+  },
+  {
+    "teamId": null,
+    "name": "PTIT HCM.epsilon_version",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Posts and Telecommunications Institute of Technology, HCMC"
+  },
+  {
+    "teamId": null,
+    "name": "NEU. hvt is the best",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "National Economics University"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU HCM GreatBioHuman",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "TCU-04",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "TeleCommunications University"
+  },
+  {
+    "teamId": null,
+    "name": "HoiChieuTroiMua_HUSC",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hue University of Science"
+  },
+  {
+    "teamId": null,
+    "name": "NEU. Apexlc",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "National Economics University"
+  },
+  {
+    "teamId": null,
+    "name": "PKA-Nevegon",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Phenikaa University"
+  },
+  {
+    "teamId": null,
+    "name": "PPU_Tri_tue_vo_san",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "People's Police University"
+  },
+  {
+    "teamId": null,
+    "name": "PPA_CodeOps",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "People's Police Academy"
+  },
+  {
+    "teamId": null,
+    "name": "FTU Knights 1",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Foreign Trade University"
+  },
+  {
+    "teamId": null,
+    "name": "HUIT.3_chu_dom_dom",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Industry and Trade"
+  },
+  {
+    "teamId": null,
+    "name": "UEH.mithixn",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Economics Ho Chi Minh City"
+  },
+  {
+    "teamId": null,
+    "name": "TDMU_MOBIUS",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Thu Dau Mot University"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUE.Secours_loops",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Education"
+  },
+  {
+    "teamId": null,
+    "name": "FPTU CT - Context Window Overflow",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "FPT University"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUTE.GoiCaNamO",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "HCMC University of Technology and Engineering"
+  },
+  {
+    "teamId": null,
+    "name": "Duy Tan T1",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Duy Tan University"
+  },
+  {
+    "teamId": null,
+    "name": "HNMU_2026",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi Metropolitan University"
+  },
+  {
+    "teamId": null,
+    "name": "HaUI.Champion",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Industry"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUE.Wolf_Alpha",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Ho Chi Minh City University of Education"
+  },
+  {
+    "teamId": null,
+    "name": "HUS.KC",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Science"
+  },
+  {
+    "teamId": null,
+    "name": "MTA_N94",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Military Technical Academy"
+  },
+  {
+    "teamId": null,
+    "name": "Navy",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Naval Academy"
+  },
+  {
+    "teamId": null,
+    "name": "FUV_Opus-5.5",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Fulbright University Vietnam"
+  },
+  {
+    "teamId": null,
+    "name": "UTH.TheAmateurs ",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Transport in Ho Chi Minh City"
+  },
+  {
+    "teamId": null,
+    "name": "TLU.stars_and_bars",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Thuyloi University"
+  },
+  {
+    "teamId": null,
+    "name": "NTU.NHD.TamThaiTu",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Nha Trang University"
+  },
+  {
+    "teamId": null,
+    "name": "UMT.FindingSoraino",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Management and Technology, Ho Chi Minh City"
+  },
+  {
+    "teamId": null,
+    "name": "UTC_Vertex",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Transport and Communications"
+  },
+  {
+    "teamId": null,
+    "name": "UTC2_Universe",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Transport and Communications, Campus in Ho Chi Minh City"
+  },
+  {
+    "teamId": null,
+    "name": "SIU_Sirocco",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "The Saigon International University"
+  },
+  {
+    "teamId": null,
+    "name": "UTE_CongNgheSo",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "The University of Danang - University of Technology and Education"
+  },
+  {
+    "teamId": null,
+    "name": "EIU.GaoPink",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Eastern International University"
+  },
+  {
+    "teamId": null,
+    "name": "The Thirty-Six Stratagems",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "HCM University of Agriculture and Forestry"
+  },
+  {
+    "teamId": null,
+    "name": "410 Gone",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "403 Forbidden",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "200 OK",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Engineering and Technology - VNU"
+  },
+  {
+    "teamId": null,
+    "name": "VKU.MasterOfJars",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "The University of Danang, Vietnam-Korea University of ICT"
+  },
+  {
+    "teamId": null,
+    "name": "VKU.TLE_WA_CE",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "The University of Danang, Vietnam-Korea University of ICT"
+  },
+  {
+    "teamId": null,
+    "name": "HCMUTE.AISlop",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "HCMC University of Technology and Engineering"
+  },
+  {
+    "teamId": null,
+    "name": "UTH.lastchance",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "University of Transport in Ho Chi Minh City"
+  },
+  {
+    "teamId": null,
+    "name": "HaUI.J4F",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Hanoi University of Industry"
+  },
+  {
+    "teamId": null,
+    "name": "PPU_TLE05",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "People's Police University"
+  },
+  {
+    "teamId": null,
+    "name": "FUV_Crescent",
+    "status": null,
+    "country": "Vietnam",
+    "institution": "Fulbright University Vietnam"
+  }
+]
