@@ -1,0 +1,642 @@
+[
+  {
+    "teamId": 91174135,
+    "teamName": "theseus_advantage",
+    "institution": "National Taiwan University",
+    "problemsSolved": 8,
+    "totalTime": 738,
+    "rank": 1
+  },
+  {
+    "teamId": 91174134,
+    "teamName": "YajuKingFlag",
+    "institution": "National Taiwan University",
+    "problemsSolved": 8,
+    "totalTime": 954,
+    "rank": 2
+  },
+  {
+    "teamId": 91178597,
+    "teamName": "Jobless",
+    "institution": "National University of Singapore",
+    "problemsSolved": 8,
+    "totalTime": 1066,
+    "rank": 3
+  },
+  {
+    "teamId": 91179254,
+    "teamName": "MAAnsur",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 7,
+    "totalTime": 1035,
+    "rank": 4
+  },
+  {
+    "teamId": 91152007,
+    "teamName": "NEU. dd if=/dev/random of=/dev/sda",
+    "institution": "National Economics University",
+    "problemsSolved": 7,
+    "totalTime": 1115,
+    "rank": 5
+  },
+  {
+    "teamId": 91174133,
+    "teamName": "nobook",
+    "institution": "National Taiwan University",
+    "problemsSolved": 6,
+    "totalTime": 433,
+    "rank": 6
+  },
+  {
+    "teamId": 91148251,
+    "teamName": "HCMUS-Tranquillitatis",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 6,
+    "totalTime": 532,
+    "rank": 7
+  },
+  {
+    "teamId": 91151522,
+    "teamName": "1 MiB",
+    "institution": "KAIST",
+    "problemsSolved": 6,
+    "totalTime": 578,
+    "rank": 8
+  },
+  {
+    "teamId": 91178697,
+    "teamName": "Afterlife",
+    "institution": "Pohang University of Science and Technology",
+    "problemsSolved": 6,
+    "totalTime": 779,
+    "rank": 9
+  },
+  {
+    "teamId": 91190594,
+    "teamName": "lembut is gonna win the game",
+    "institution": "BINUS University",
+    "problemsSolved": 5,
+    "totalTime": 480,
+    "rank": 10
+  },
+  {
+    "teamId": 91169015,
+    "teamName": "PTIT. Battle Cats",
+    "institution": "Posts and Telecommunications Institute of Technology, HN",
+    "problemsSolved": 5,
+    "totalTime": 511,
+    "rank": 11
+  },
+  {
+    "teamId": 91179253,
+    "teamName": "sesselesu!",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 5,
+    "totalTime": 513,
+    "rank": 12
+  },
+  {
+    "teamId": 91171239,
+    "teamName": "NYCU_unbeLEAFable",
+    "institution": "National Yang Ming Chiao Tung University",
+    "problemsSolved": 5,
+    "totalTime": 579,
+    "rank": 13
+  },
+  {
+    "teamId": 91178598,
+    "teamName": "3637",
+    "institution": "National University of Singapore",
+    "problemsSolved": 5,
+    "totalTime": 583,
+    "rank": 14
+  },
+  {
+    "teamId": 91177988,
+    "teamName": "HyeonWooJin",
+    "institution": "Hanyang University",
+    "problemsSolved": 5,
+    "totalTime": 640,
+    "rank": 15
+  },
+  {
+    "teamId": 91182769,
+    "teamName": "NightCodingKnightUnited",
+    "institution": "National Cheng Kung University",
+    "problemsSolved": 5,
+    "totalTime": 738,
+    "rank": 16
+  },
+  {
+    "teamId": 91184296,
+    "teamName": "forced to be dash space dash asterisk",
+    "institution": "Chulalongkorn University",
+    "problemsSolved": 5,
+    "totalTime": 963,
+    "rank": 17
+  },
+  {
+    "teamId": 91148257,
+    "teamName": "HCMUS-StarterTrio",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 5,
+    "totalTime": 977,
+    "rank": 18
+  },
+  {
+    "teamId": 91186659,
+    "teamName": "VinEnsure",
+    "institution": "VinUniversity",
+    "problemsSolved": 4,
+    "totalTime": 330,
+    "rank": 19
+  },
+  {
+    "teamId": 91178599,
+    "teamName": "linh",
+    "institution": "National University of Singapore",
+    "problemsSolved": 4,
+    "totalTime": 346,
+    "rank": 20
+  },
+  {
+    "teamId": 91190601,
+    "teamName": "pingin sejago GPT",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 4,
+    "totalTime": 349,
+    "rank": 21
+  },
+  {
+    "teamId": 91181892,
+    "teamName": "BKDN.Fortunati",
+    "institution": "University of Science and Technology - The University of Danang",
+    "problemsSolved": 4,
+    "totalTime": 354,
+    "rank": 22
+  },
+  {
+    "teamId": 91190597,
+    "teamName": "Absolute Cinema.mkv",
+    "institution": "BINUS University",
+    "problemsSolved": 4,
+    "totalTime": 373,
+    "rank": 23
+  },
+  {
+    "teamId": 91190595,
+    "teamName": "MamaCoco",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 4,
+    "totalTime": 417,
+    "rank": 24
+  },
+  {
+    "teamId": 91190596,
+    "teamName": "day 1 masuk icc",
+    "institution": "Universitas Hasanuddin",
+    "problemsSolved": 4,
+    "totalTime": 561,
+    "rank": 25
+  },
+  {
+    "teamId": 91171667,
+    "teamName": "cheese_cake",
+    "institution": "National Cheng Kung University",
+    "problemsSolved": 4,
+    "totalTime": 593,
+    "rank": 26
+  },
+  {
+    "teamId": 91190609,
+    "teamName": "67",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 4,
+    "totalTime": 623,
+    "rank": 27
+  },
+  {
+    "teamId": 91183362,
+    "teamName": "4.5 ★★★★⯪ (777☘ reviews) ☺",
+    "institution": "Singapore University of Technology and Design",
+    "problemsSolved": 4,
+    "totalTime": 681,
+    "rank": 28
+  },
+  {
+    "teamId": 91176594,
+    "teamName": "Dont Die Yet",
+    "institution": "Sogang University",
+    "problemsSolved": 4,
+    "totalTime": 713,
+    "rank": 29
+  },
+  {
+    "teamId": 91190614,
+    "teamName": "diajak kak zaky ikut inc icpc",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 4,
+    "totalTime": 758,
+    "rank": 30
+  },
+  {
+    "teamId": 91190605,
+    "teamName": "TriTrieTree",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 4,
+    "totalTime": 816,
+    "rank": 31
+  },
+  {
+    "teamId": 91190606,
+    "teamName": "saya akan lawan",
+    "institution": "Institut Teknologi Sepuluh Nopember",
+    "problemsSolved": 3,
+    "totalTime": 253,
+    "rank": 32
+  },
+  {
+    "teamId": 91179260,
+    "teamName": "Stars Compiled",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 3,
+    "totalTime": 260,
+    "rank": 33
+  },
+  {
+    "teamId": 91190602,
+    "teamName": "mamaa, pengen masuk APAC",
+    "institution": "BINUS University",
+    "problemsSolved": 3,
+    "totalTime": 301,
+    "rank": 34
+  },
+  {
+    "teamId": 91190598,
+    "teamName": "DoaAyahRestuIbu",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 3,
+    "totalTime": 323,
+    "rank": 35
+  },
+  {
+    "teamId": 91169016,
+    "teamName": "PTIT. The Last Error",
+    "institution": "Posts and Telecommunications Institute of Technology, HN",
+    "problemsSolved": 3,
+    "totalTime": 351,
+    "rank": 36
+  },
+  {
+    "teamId": 91190608,
+    "teamName": "bismillah aja dulu",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 3,
+    "totalTime": 364,
+    "rank": 37
+  },
+  {
+    "teamId": 91179225,
+    "teamName": "DreamingNoBubble",
+    "institution": "National Tsing Hua University",
+    "problemsSolved": 3,
+    "totalTime": 374,
+    "rank": 38
+  },
+  {
+    "teamId": 91185507,
+    "teamName": "FPTU Context Window Overflow",
+    "institution": "FPT University",
+    "problemsSolved": 3,
+    "totalTime": 379,
+    "rank": 39
+  },
+  {
+    "teamId": 91190612,
+    "teamName": "Ah Papoy Lah",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 3,
+    "totalTime": 439,
+    "rank": 40
+  },
+  {
+    "teamId": 91182763,
+    "teamName": "HCMUT Penguinness",
+    "institution": "Ho Chi Minh City University of Technology",
+    "problemsSolved": 3,
+    "totalTime": 467,
+    "rank": 41
+  },
+  {
+    "teamId": 91190600,
+    "teamName": "New CP Leak",
+    "institution": "BINUS University",
+    "problemsSolved": 3,
+    "totalTime": 537,
+    "rank": 42
+  },
+  {
+    "teamId": 91190616,
+    "teamName": "aku sih yes",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 72,
+    "rank": 43
+  },
+  {
+    "teamId": 91185508,
+    "teamName": "FPTU Algorillas",
+    "institution": "FPT University",
+    "problemsSolved": 2,
+    "totalTime": 81,
+    "rank": 44
+  },
+  {
+    "teamId": 91190607,
+    "teamName": "where the party at? (tribute to bg Vanes btw)",
+    "institution": "Universitas Tanjungpura",
+    "problemsSolved": 2,
+    "totalTime": 83,
+    "rank": 45
+  },
+  {
+    "teamId": 91190599,
+    "teamName": "when yh bisa wf",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 85,
+    "rank": 46
+  },
+  {
+    "teamId": 91179249,
+    "teamName": "No_AC_No_Home",
+    "institution": "National Taiwan Ocean University",
+    "problemsSolved": 2,
+    "totalTime": 86,
+    "rank": 47
+  },
+  {
+    "teamId": 91190626,
+    "teamName": "trieHard",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 2,
+    "totalTime": 97,
+    "rank": 48
+  },
+  {
+    "teamId": 91190635,
+    "teamName": "Looking for FS",
+    "institution": "Universitas Gadjah Mada",
+    "problemsSolved": 2,
+    "totalTime": 99,
+    "rank": 49
+  },
+  {
+    "teamId": 91190622,
+    "teamName": "paha babi",
+    "institution": "BINUS University",
+    "problemsSolved": 2,
+    "totalTime": 100,
+    "rank": 50
+  },
+  {
+    "teamId": 91190643,
+    "teamName": "Bersama Michael membangun negeri",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 105,
+    "rank": 51
+  },
+  {
+    "teamId": 91190619,
+    "teamName": "KAPAL KARGO BANYUWANGI",
+    "institution": "BINUS University",
+    "problemsSolved": 2,
+    "totalTime": 108,
+    "rank": 52
+  },
+  {
+    "teamId": 91190621,
+    "teamName": "javACisKEY",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 116,
+    "rank": 53
+  },
+  {
+    "teamId": 91190629,
+    "teamName": "2peak1larp",
+    "institution": "Universitas Tanjungpura",
+    "problemsSolved": 2,
+    "totalTime": 122,
+    "rank": 54
+  },
+  {
+    "teamId": 91190603,
+    "teamName": "AVG RAREFISH SPEAKER",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 124,
+    "rank": 55
+  },
+  {
+    "teamId": 91190634,
+    "teamName": "1e6+7",
+    "institution": "Politeknik Negeri Bandung",
+    "problemsSolved": 2,
+    "totalTime": 140,
+    "rank": 56
+  },
+  {
+    "teamId": 91190625,
+    "teamName": "Nasi cumi hitam madura pak kris",
+    "institution": "BINUS University",
+    "problemsSolved": 2,
+    "totalTime": 150,
+    "rank": 57
+  },
+  {
+    "teamId": 91190620,
+    "teamName": "Automemoir",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 2,
+    "totalTime": 161,
+    "rank": 58
+  },
+  {
+    "teamId": 91190628,
+    "teamName": "Kami Takut Sama Penghuni Leaderboard",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 163,
+    "rank": 59
+  },
+  {
+    "teamId": 91190618,
+    "teamName": "GK",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 2,
+    "totalTime": 163,
+    "rank": 60
+  },
+  {
+    "teamId": 91190611,
+    "teamName": "El When Yh",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 177,
+    "rank": 61
+  },
+  {
+    "teamId": 91190615,
+    "teamName": "Cap(e)ybara",
+    "institution": "Parahyangan University",
+    "problemsSolved": 2,
+    "totalTime": 187,
+    "rank": 62
+  },
+  {
+    "teamId": 91190604,
+    "teamName": "WAduh TLEdor, high coRTEsol, MLEdak",
+    "institution": "Universitas Indonesia",
+    "problemsSolved": 2,
+    "totalTime": 195,
+    "rank": 63
+  },
+  {
+    "teamId": 91190617,
+    "teamName": "MEOWing",
+    "institution": "Brawijaya University",
+    "problemsSolved": 2,
+    "totalTime": 199,
+    "rank": 64
+  },
+  {
+    "teamId": 91190613,
+    "teamName": "fortinaiti ila babaji",
+    "institution": "BINUS University",
+    "problemsSolved": 2,
+    "totalTime": 212,
+    "rank": 65
+  },
+  {
+    "teamId": 91190636,
+    "teamName": "Nasi Padang Lauk Rendang",
+    "institution": "Universitas Diponegoro",
+    "problemsSolved": 2,
+    "totalTime": 248,
+    "rank": 66
+  },
+  {
+    "teamId": 91190627,
+    "teamName": "Universitas IPB (UI)",
+    "institution": "Institut Pertanian Bogor",
+    "problemsSolved": 2,
+    "totalTime": 310,
+    "rank": 67
+  },
+  {
+    "teamId": 91190610,
+    "teamName": "Crispy MSG",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 2,
+    "totalTime": 311,
+    "rank": 68
+  },
+  {
+    "teamId": 91190637,
+    "teamName": "nasi ayam gratis aku",
+    "institution": "Sam Ratulangi University",
+    "problemsSolved": 2,
+    "totalTime": 316,
+    "rank": 69
+  },
+  {
+    "teamId": 91190624,
+    "teamName": "while (!accepted) { cry(); submit(); blame(teammate); }",
+    "institution": "Universitas Mikroskil",
+    "problemsSolved": 2,
+    "totalTime": 356,
+    "rank": 70
+  },
+  {
+    "teamId": 91190631,
+    "teamName": "Eagle 2",
+    "institution": "Universitas Pelita Harapan",
+    "problemsSolved": 2,
+    "totalTime": 391,
+    "rank": 71
+  },
+  {
+    "teamId": 91190623,
+    "teamName": "DFS",
+    "institution": "Institut Teknologi Sepuluh Nopember",
+    "problemsSolved": 1,
+    "totalTime": 17,
+    "rank": 72
+  },
+  {
+    "teamId": 91190639,
+    "teamName": "pejuang travel hari rabu",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 1,
+    "totalTime": 24,
+    "rank": 73
+  },
+  {
+    "teamId": 91190630,
+    "teamName": "Git Gud",
+    "institution": "University of Padjadjaran",
+    "problemsSolved": 1,
+    "totalTime": 27,
+    "rank": 74
+  },
+  {
+    "teamId": 91190633,
+    "teamName": "Mie Ayam Euler",
+    "institution": "BINUS University",
+    "problemsSolved": 1,
+    "totalTime": 27,
+    "rank": 74
+  },
+  {
+    "teamId": 91190642,
+    "teamName": "sehari dihidup",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 1,
+    "totalTime": 28,
+    "rank": 76
+  },
+  {
+    "teamId": 91190632,
+    "teamName": "ShockCode",
+    "institution": "Parahyangan University",
+    "problemsSolved": 1,
+    "totalTime": 54,
+    "rank": 77
+  },
+  {
+    "teamId": 91190638,
+    "teamName": "Pemula (pemain udah lama)",
+    "institution": "Universitas Pendidikan Indonesia",
+    "problemsSolved": 1,
+    "totalTime": 90,
+    "rank": 78
+  },
+  {
+    "teamId": 91190641,
+    "teamName": "Hopeless",
+    "institution": "Institut Teknologi Bandung",
+    "problemsSolved": 1,
+    "totalTime": 101,
+    "rank": 79
+  },
+  {
+    "teamId": 91190640,
+    "teamName": "Anchovy",
+    "institution": "BINUS University",
+    "problemsSolved": 0,
+    "totalTime": 0,
+    "rank": 80
+  }
+]

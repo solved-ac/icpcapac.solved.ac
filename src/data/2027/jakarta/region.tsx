@@ -1,34 +1,33 @@
 import { Jakarta as Jakarta2026 } from "../../2026/jakarta/region";
+import { INSTITUTION_REGION_MAP } from "../../institutions/institution";
 import { type Regional, RegionalStatus } from "../../types";
 import {
-  countTeamNames,
   countTeams,
   countUniversities,
   type RegionScoreArgs,
   regionScore,
 } from "../regionScore";
 import prelimsStandings from "./Indonesia2027NationalStandings.json";
-import domesticTeams from "./Jakarta2027DomesticTeams.json";
+import regionalStandings from "./Jakarta2027Standings.json";
 
-// No list of local teams is published. `domesticTeams` is an estimate: the 61
-// teams the official INC 2026 standings on icpc.global set apart from the
-// rest, which are the 56 ranked teams (General group) and the 5 cited with
-// "Honors" (Supplementary group). The INC rules advance the top 40 of the
-// General group and the top 5 of the Supplementary group, and invite further
-// General group teams up to about 55 local teams:
-// https://competition.binus.ac.id/icpc2026/inc_rules.pdf
-
-// Foreign teams accepted on icpc.global as of 2026-11-14. Their names are not
-// public.
-const FOREIGN_TEAMS_ACCEPTED = 30;
-// Last season the foreign teams at the five sites came from about two
-// universities for every three teams.
-const FOREIGN_UNIVS_ESTIMATE = 20;
+// TODO replace `regionalStandings` with the official standings once
+// icpc.global publishes them:
+//   node scripts/icpc_global_fetch.mjs standings Jakarta-2027 <this file>
+// Until then it is the final scoreboard of the contest's DOMjudge, whose
+// team ids are DOMjudge's, not icpc.global's.
+//
+// `Jakarta2027DomesticTeams.json` is the estimate of the local teams made
+// before the contest, kept as a record; all 50 Indonesian teams that
+// competed were in it.
 
 const INDONESIA_REGION_SCORE: RegionScoreArgs = {
-  univs: countUniversities(domesticTeams) + FOREIGN_UNIVS_ESTIMATE,
-  teams: countTeamNames(domesticTeams) + FOREIGN_TEAMS_ACCEPTED,
-  foreignTeams: FOREIGN_TEAMS_ACCEPTED,
+  univs: countUniversities(regionalStandings),
+  teams: countTeams(regionalStandings),
+  foreignTeams: countTeams(
+    regionalStandings.filter(
+      (team) => INSTITUTION_REGION_MAP.get(team.institution) !== "IDN",
+    ),
+  ),
   teamsPrelim: countTeams(prelimsStandings),
   univsPrelim: countUniversities(prelimsStandings),
 };
@@ -47,22 +46,19 @@ export const Jakarta: Regional = {
   },
   icpcCode: "Jakarta-2027",
   url: "https://competition.binus.ac.id/icpc2026/",
-  status: RegionalStatus.preliminariesFinished,
+  status: RegionalStatus.regionalsFinished,
   score: regionScore(INDONESIA_REGION_SCORE),
   scoreDetails: INDONESIA_REGION_SCORE,
-  regionalTeams: domesticTeams,
+  scoreboard: regionalStandings,
   lastYear: Jakarta2026,
   disclaimer: (
     <>
-      The team list is an estimate. No list of local teams is published; shown
-      are the 61 teams that the official standings of the Indonesia National
-      Contest rank or cite with honors, which is the group the{" "}
-      <a href="https://competition.binus.ac.id/icpc2026/inc_rules.pdf">
-        INC rules
+      Scoreboard is not yet published in the ICPC system. It is converted from
+      the final standings at{" "}
+      <a href="https://competition.binus.ac.id/contest/public">
+        https://competition.binus.ac.id/contest/public
       </a>{" "}
-      advance from. The foreign teams are not announced: the site score counts
-      the {FOREIGN_TEAMS_ACCEPTED} foreign teams accepted on icpc.global so far,
-      from an estimated {FOREIGN_UNIVS_ESTIMATE} universities.
+      on 2026-11-30.
     </>
   ),
 };
