@@ -15,8 +15,8 @@ import { Yunlin } from "./yunlin/region";
 export const season2027: Season = {
   id: "2027",
   label: "2026-2027",
-  // P is not announced for the 2027 Championship; last season's 70 is assumed.
-  cutline: 70,
+  // P is not announced for the 2027 Championship; 65 is assumed.
+  cutline: 65,
   // By contest date. Bangkok and Manila hold no regional this season.
   regionals: [Seoul, Jakarta, Yokohama, Danang, Yunlin],
   mergedTeams,
@@ -48,8 +48,8 @@ export const season2027: Season = {
       title: "Constraints",
       body: (
         <>
-          The number of teams for the 2027 Championship is not announced. Last
-          season&rsquo;s 70 is assumed.
+          The number of teams for the 2027 Championship is not announced, but it
+          is likely to be 65.
         </>
       ),
     },
