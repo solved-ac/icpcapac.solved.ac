@@ -348,5 +348,12 @@
     "status": null,
     "country": "Japan",
     "institution": "Kyoto Sangyo University"
+  },
+  {
+    "teamId": null,
+    "name": "single core",
+    "status": null,
+    "country": "Japan",
+    "institution": "Kogakuin University"
   }
 ]
