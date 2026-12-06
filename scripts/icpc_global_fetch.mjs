@@ -60,7 +60,11 @@ async function standings(contestId) {
       (await get(
         `search/contest/${contestId}?q=${encodeURIComponent(query)}&page=${page}&size=${pageSize}`,
       )) ?? [];
-    rows.push(...batch);
+    // icpc.global keeps stray whitespace around team names; teams are
+    // matched across contests by name, so it is trimmed here.
+    rows.push(
+      ...batch.map((row) => ({ ...row, teamName: row.teamName?.trim() })),
+    );
     if (batch.length < pageSize) break;
   }
   return rows;

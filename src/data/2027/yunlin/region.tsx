@@ -5,6 +5,7 @@ import {
   type TeamInStandingsLike,
 } from "../../types";
 import {
+  countTeamNames,
   countTeams,
   countUniversities,
   type RegionScoreArgs,
@@ -13,6 +14,7 @@ import {
 import prelimsOnlineStandings from "./Taiwan2027OnlineStandings.json";
 import prelimsPrivateUSStandings from "./Taiwan2027PrivateUStandings.json";
 import prelimsTechUSStandings from "./Taiwan2027TechUStandings.json";
+import regionalTeams from "./Yunlin2027Teams.json";
 
 // Remove duplicate teams in prelims standings:
 // in Taiwan, one team can participate in multiple prelims contests
@@ -37,23 +39,15 @@ const TAIWAN_PRELIMS_ALL_STANDINGS = (() => {
   return prelimsAllStandings;
 })();
 
-// No team list is published. icpc.global lists 100 teams accepted at the
-// on-site (domestic) site and 10 at the foreign teams site as of 2026-11-14,
-// which is what https://www.icpc.tw/en/events/2026/team-selection/ provides
-// for. Their names are not public, and applying the published selection
-// rule to the preliminary standings only reproduced 78 of last season's 100
-// domestic teams, so no names are guessed.
-const DOMESTIC_TEAMS_ACCEPTED = 100;
-const FOREIGN_TEAMS_ACCEPTED = 10;
-// Last season's Taichung regional: 31 Taiwanese universities, and 7 foreign
-// ones for its 10 foreign teams.
-const DOMESTIC_UNIVS_LAST_SEASON = 31;
-const FOREIGN_UNIVS_ESTIMATE = 7;
-
+// `regionalTeams` is the "ICPC Team List" of the contest guide of
+// 2026-12-04, https://www.icpc.tw/media/2026/icpc2026-contest-guide-20261204.pdf:
+// 100 domestic and 10 foreign teams, as accepted on icpc.global.
 const TAIWAN_REGION_SCORE: RegionScoreArgs = {
-  univs: DOMESTIC_UNIVS_LAST_SEASON + FOREIGN_UNIVS_ESTIMATE,
-  teams: DOMESTIC_TEAMS_ACCEPTED + FOREIGN_TEAMS_ACCEPTED,
-  foreignTeams: FOREIGN_TEAMS_ACCEPTED,
+  univs: countUniversities(regionalTeams),
+  teams: countTeamNames(regionalTeams),
+  foreignTeams: countTeamNames(
+    regionalTeams.filter((team) => team.country !== "Taiwan"),
+  ),
   teamsPrelim: countTeams(TAIWAN_PRELIMS_ALL_STANDINGS),
   univsPrelim: countUniversities(TAIWAN_PRELIMS_ALL_STANDINGS),
 };
@@ -72,16 +66,16 @@ export const Yunlin: Regional = {
   status: RegionalStatus.preliminariesFinished,
   score: regionScore(TAIWAN_REGION_SCORE),
   scoreDetails: TAIWAN_REGION_SCORE,
-  regionalTeams: [],
+  regionalTeams,
   lastYear: Taichung2026,
   disclaimer: (
     <>
-      The team list is not published. The preliminary counts are from the
-      official standings of TOPC, TUPC and PUPC. For the regional, the site
-      score uses the {DOMESTIC_TEAMS_ACCEPTED} domestic and{" "}
-      {FOREIGN_TEAMS_ACCEPTED} foreign teams accepted on icpc.global, and
-      assumes as many universities as last season&rsquo;s Taichung regional (
-      {DOMESTIC_UNIVS_LAST_SEASON} Taiwanese, {FOREIGN_UNIVS_ESTIMATE} foreign).
+      The team list is converted from the{" "}
+      <a href="https://www.icpc.tw/media/2026/icpc2026-contest-guide-20261204.pdf">
+        contest guide
+      </a>{" "}
+      of 2026-12-04. The preliminary counts are from the official standings of
+      TOPC, TUPC and PUPC.
     </>
   ),
 };

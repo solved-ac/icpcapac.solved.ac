@@ -37,7 +37,8 @@ const TeamRow = memo(function TeamRow({
       <Table.Cell {...numericCell}>
         {team.recalculatedRank === -1 ? "-" : team.recalculatedRank}
       </Table.Cell>
-      <Table.Cell {...numericCell}>{team.rank}</Table.Cell>
+      {/* icpc.global gives honorable mentions no rank. */}
+      <Table.Cell {...numericCell}>{team.rank ?? "-"}</Table.Cell>
       <Table.Cell {...labelCell}>
         <Region region={regionOf(team.institution)} />
       </Table.Cell>

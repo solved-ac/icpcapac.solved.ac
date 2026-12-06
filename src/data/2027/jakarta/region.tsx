@@ -10,12 +10,6 @@ import {
 import prelimsStandings from "./Indonesia2027NationalStandings.json";
 import regionalStandings from "./Jakarta2027Standings.json";
 
-// TODO replace `regionalStandings` with the official standings once
-// icpc.global publishes them:
-//   node scripts/icpc_global_fetch.mjs standings Jakarta-2027 <this file>
-// Until then it is the final scoreboard of the contest's DOMjudge, whose
-// team ids are DOMjudge's, not icpc.global's.
-//
 // `Jakarta2027DomesticTeams.json` is the estimate of the local teams made
 // before the contest, kept as a record; all 50 Indonesian teams that
 // competed were in it.
@@ -51,14 +45,4 @@ export const Jakarta: Regional = {
   scoreDetails: INDONESIA_REGION_SCORE,
   scoreboard: regionalStandings,
   lastYear: Jakarta2026,
-  disclaimer: (
-    <>
-      Scoreboard is not yet published in the ICPC system. It is converted from
-      the final standings at{" "}
-      <a href="https://competition.binus.ac.id/contest/public">
-        https://competition.binus.ac.id/contest/public
-      </a>{" "}
-      on 2026-11-30.
-    </>
-  ),
 };

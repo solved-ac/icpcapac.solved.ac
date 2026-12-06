@@ -1,0 +1,772 @@
+[
+  {
+    "teamId": null,
+    "name": "lembut is gonna win the game",
+    "status": null,
+    "country": "Indonesia",
+    "institution": "BINUS University"
+  },
+  {
+    "teamId": null,
+    "name": "The b in problem b stands for brick",
+    "status": null,
+    "country": "Philippines",
+    "institution": "De La Salle University"
+  },
+  {
+    "teamId": null,
+    "name": "DoURememberHowManyLinesOfCodeUHaveWrittenSoFar",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Feng Chia University"
+  },
+  {
+    "teamId": null,
+    "name": "Peko ra story",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Feng Chia University"
+  },
+  {
+    "teamId": null,
+    "name": "Strawberrry",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Feng Chia University"
+  },
+  {
+    "teamId": null,
+    "name": "Jc11",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Fu Jen Catholic University"
+  },
+  {
+    "teamId": null,
+    "name": "muggle",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Fu Jen Catholic University"
+  },
+  {
+    "teamId": null,
+    "name": "ONE ONE ONE",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Fu Jen Catholic University"
+  },
+  {
+    "teamId": null,
+    "name": "GU",
+    "status": null,
+    "country": "Japan",
+    "institution": "Gifu University"
+  },
+  {
+    "teamId": null,
+    "name": "AC for Everything",
+    "status": null,
+    "country": "Thailand",
+    "institution": "Kasetsart University - Thailand"
+  },
+  {
+    "teamId": null,
+    "name": "mHm",
+    "status": null,
+    "country": "Japan",
+    "institution": "Keio University"
+  },
+  {
+    "teamId": null,
+    "name": "MCU_AJW",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Ming Chuan University"
+  },
+  {
+    "teamId": null,
+    "name": "MCU_Panda",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Ming Chuan University"
+  },
+  {
+    "teamId": null,
+    "name": "MCU_SAF",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Ming Chuan University"
+  },
+  {
+    "teamId": null,
+    "name": "MCU_SID",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Ming Chuan University"
+  },
+  {
+    "teamId": null,
+    "name": "ReiOumuaMaimaisGachi",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Central University"
+  },
+  {
+    "teamId": null,
+    "name": "woowoowoo",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Central University"
+  },
+  {
+    "teamId": null,
+    "name": "#include<seg_tree>",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng Kung University"
+  },
+  {
+    "teamId": null,
+    "name": "cheese_cake",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng Kung University"
+  },
+  {
+    "teamId": null,
+    "name": "Duck Pancakes",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng Kung University"
+  },
+  {
+    "teamId": null,
+    "name": "HTT",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng Kung University"
+  },
+  {
+    "teamId": null,
+    "name": "NCKU numerator",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng Kung University"
+  },
+  {
+    "teamId": null,
+    "name": "NightCodingKnightUnited",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng Kung University"
+  },
+  {
+    "teamId": null,
+    "name": "official beautiful fruit",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng Kung University"
+  },
+  {
+    "teamId": null,
+    "name": "NCCU_FresherMan",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng-Chi University"
+  },
+  {
+    "teamId": null,
+    "name": "NCCU_FresherMan_2",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng-Chi University"
+  },
+  {
+    "teamId": null,
+    "name": "no job",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Cheng-Chi University"
+  },
+  {
+    "teamId": null,
+    "name": "Anon NCNU",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chi Nan University"
+  },
+  {
+    "teamId": null,
+    "name": "Chinese can fly",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chiayi University"
+  },
+  {
+    "teamId": null,
+    "name": "CCU_123",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chung Cheng University"
+  },
+  {
+    "teamId": null,
+    "name": "CCU_BABABOY",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chung Cheng University"
+  },
+  {
+    "teamId": null,
+    "name": "CCU_c0mpile_error",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chung Cheng University"
+  },
+  {
+    "teamId": null,
+    "name": "CCU_CSeeU",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chung Cheng University"
+  },
+  {
+    "teamId": null,
+    "name": "CCU_HelloWorld",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chung Cheng University"
+  },
+  {
+    "teamId": null,
+    "name": "che can win with two dog",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chung Hsing University"
+  },
+  {
+    "teamId": null,
+    "name": "Pytree_all_my_god",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Chung Hsing University"
+  },
+  {
+    "teamId": null,
+    "name": "Ctrl C + Ctrl V",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Formosa University"
+  },
+  {
+    "teamId": null,
+    "name": "Dr.Wei-Shih_Liu",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Formosa University"
+  },
+  {
+    "teamId": null,
+    "name": "NFU_TLE",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Formosa University"
+  },
+  {
+    "teamId": null,
+    "name": "DSking",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Sun-Yat-Sen University"
+  },
+  {
+    "teamId": null,
+    "name": "NSYSU_Bat",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Sun-Yat-Sen University"
+  },
+  {
+    "teamId": null,
+    "name": "NSYSU_Cat",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Sun-Yat-Sen University"
+  },
+  {
+    "teamId": null,
+    "name": "NSYSU_Dog",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Sun-Yat-Sen University"
+  },
+  {
+    "teamId": null,
+    "name": "NUTC_HLC",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taichung University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "NUTC_Potato",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taichung University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "NTPU U2",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taipei University"
+  },
+  {
+    "teamId": null,
+    "name": "ntpu::setprecision(250)",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taipei University"
+  },
+  {
+    "teamId": null,
+    "name": "Never gonna give you up",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taipei University of Business"
+  },
+  {
+    "teamId": null,
+    "name": "ntubisgod",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taipei University of Business"
+  },
+  {
+    "teamId": null,
+    "name": "NTUT_Brain Overflow",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taipei University of Technology"
+  },
+  {
+    "teamId": null,
+    "name": "O(yes)",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taipei University of Technology"
+  },
+  {
+    "teamId": null,
+    "name": "NTNU_pheonix",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Normal University"
+  },
+  {
+    "teamId": null,
+    "name": "NTNU_Sparks",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Normal University"
+  },
+  {
+    "teamId": null,
+    "name": "NTNU_SPY",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Normal University"
+  },
+  {
+    "teamId": null,
+    "name": "Gugachad Lemma",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Ocean University"
+  },
+  {
+    "teamId": null,
+    "name": "mihabar",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Ocean University"
+  },
+  {
+    "teamId": null,
+    "name": "No_AC_No_Home",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Ocean University"
+  },
+  {
+    "teamId": null,
+    "name": "stack underflow super ultra generator",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Ocean University"
+  },
+  {
+    "teamId": null,
+    "name": "weeeeeeeee",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan Ocean University"
+  },
+  {
+    "teamId": null,
+    "name": "boss_ez",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "Chromatic Trinity",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "Leafy_Green",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "MangoToast",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "nobook",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "QwQ_AA",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "revoNTUlet",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "theseus_advantage",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "Tideology",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "YajuKingFlag",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Taiwan University"
+  },
+  {
+    "teamId": null,
+    "name": "24YearOldIsStudent",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "Blue Goes Green",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "DreamingNoBubble",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "LCS_eng",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "NTHU_NiuLai",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "NTHU_TODO",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "QQ Naming Our Team is Too Hard",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "QuackPudding",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "Vegetarian",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "whyAC",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Tsing Hua University"
+  },
+  {
+    "teamId": null,
+    "name": "GUGUGAGA",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National University of Kaohsiung"
+  },
+  {
+    "teamId": null,
+    "name": "u i a i u i a i u i a",
+    "status": null,
+    "country": "Singapore",
+    "institution": "National University of Singapore"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_AntUpTree",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_BakaSearchTree",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_CartesianTree3",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_DynamicSegTree",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_FlowerBornWhatTree",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_FriedRice",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_LemonTree",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_Maroon_3",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_Trick_or_TREE",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "NYCU_unbeLEAFable",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yang Ming Chiao Tung University"
+  },
+  {
+    "teamId": null,
+    "name": "DuckBobbyBobbyBo",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yunlin University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "Mom! I don't know how to code",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "National Yunlin University of Science and Technology"
+  },
+  {
+    "teamId": null,
+    "name": "Ave mujica",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Providence University"
+  },
+  {
+    "teamId": null,
+    "name": "Pinkfong",
+    "status": null,
+    "country": "Korea",
+    "institution": "Soongsil University"
+  },
+  {
+    "teamId": null,
+    "name": "TKU_NoNeedCodebook",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Tamkang University"
+  },
+  {
+    "teamId": null,
+    "name": "AAOA",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Tatung University"
+  },
+  {
+    "teamId": null,
+    "name": "hahahahaha",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Tatung University"
+  },
+  {
+    "teamId": null,
+    "name": "RecEight",
+    "status": null,
+    "country": "Japan",
+    "institution": "The University of Tokyo"
+  },
+  {
+    "teamId": null,
+    "name": "StaticTopYutaka",
+    "status": null,
+    "country": "Japan",
+    "institution": "University of Aizu"
+  },
+  {
+    "teamId": null,
+    "name": "BuYaoJiao",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "University of Taipei"
+  },
+  {
+    "teamId": null,
+    "name": "NENP",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "University of Taipei"
+  },
+  {
+    "teamId": null,
+    "name": "Pum_Pum_Hero_is_not_dead",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "University of Taipei"
+  },
+  {
+    "teamId": null,
+    "name": "REVENGE OF B",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "University of Taipei"
+  },
+  {
+    "teamId": null,
+    "name": "Super Debugger Ant",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "University of Taipei"
+  },
+  {
+    "teamId": null,
+    "name": "Factorial of Sigma",
+    "status": null,
+    "country": "Japan",
+    "institution": "Waseda University"
+  },
+  {
+    "teamId": null,
+    "name": "YZU_Dijkstonaut",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Yuan Ze University"
+  },
+  {
+    "teamId": null,
+    "name": "YZU_GenshinNB",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Yuan Ze University"
+  },
+  {
+    "teamId": null,
+    "name": "YZU_Triumph",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Yuan Ze University"
+  },
+  {
+    "teamId": null,
+    "name": "YZU_YangJunWei",
+    "status": null,
+    "country": "Taiwan",
+    "institution": "Yuan Ze University"
+  }
+]
