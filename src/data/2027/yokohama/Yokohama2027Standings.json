@@ -1,0 +1,490 @@
+[
+  {
+    "teamId": 97000045,
+    "teamName": "yawn at the top",
+    "institution": "The University of Osaka",
+    "problemsSolved": 10,
+    "totalTime": 1298,
+    "rank": 1
+  },
+  {
+    "teamId": 97000016,
+    "teamName": "bogosort",
+    "institution": "Kyoto University",
+    "problemsSolved": 10,
+    "totalTime": 1327,
+    "rank": 2
+  },
+  {
+    "teamId": 97000018,
+    "teamName": "polyrhythm",
+    "institution": "Kyoto University",
+    "problemsSolved": 10,
+    "totalTime": 1378,
+    "rank": 3
+  },
+  {
+    "teamId": 97000010,
+    "teamName": "Phantasm",
+    "institution": "Institute of Science Tokyo",
+    "problemsSolved": 9,
+    "totalTime": 1110,
+    "rank": 4
+  },
+  {
+    "teamId": 97000048,
+    "teamName": "u_u ..zZZ",
+    "institution": "The University of Tokyo",
+    "problemsSolved": 9,
+    "totalTime": 1110,
+    "rank": 5
+  },
+  {
+    "teamId": 97000046,
+    "teamName": "CCXX",
+    "institution": "The University of Tokyo",
+    "problemsSolved": 9,
+    "totalTime": 1211,
+    "rank": 6
+  },
+  {
+    "teamId": 97000008,
+    "teamName": "Chronus",
+    "institution": "Institute of Science Tokyo",
+    "problemsSolved": 9,
+    "totalTime": 1282,
+    "rank": 7
+  },
+  {
+    "teamId": 97000013,
+    "teamName": "Rinshan Solution",
+    "institution": "Keio University",
+    "problemsSolved": 9,
+    "totalTime": 1322,
+    "rank": 8
+  },
+  {
+    "teamId": 97000056,
+    "teamName": "StaticTopYutaka",
+    "institution": "University of Aizu",
+    "problemsSolved": 8,
+    "totalTime": 1031,
+    "rank": 9
+  },
+  {
+    "teamId": 97000029,
+    "teamName": "Leafy_Green",
+    "institution": "National Taiwan University",
+    "problemsSolved": 8,
+    "totalTime": 1096,
+    "rank": 10
+  },
+  {
+    "teamId": 97000009,
+    "teamName": "kokuu",
+    "institution": "Institute of Science Tokyo",
+    "problemsSolved": 8,
+    "totalTime": 1168,
+    "rank": 11
+  },
+  {
+    "teamId": 97000032,
+    "teamName": "u i a i u i a i u i a",
+    "institution": "National University of Singapore",
+    "problemsSolved": 8,
+    "totalTime": 1378,
+    "rank": 12
+  },
+  {
+    "teamId": 97000061,
+    "teamName": "Reboot Ssal Game",
+    "institution": "Yonsei University",
+    "problemsSolved": 7,
+    "totalTime": 816,
+    "rank": 13
+  },
+  {
+    "teamId": 97000024,
+    "teamName": "sesselesu!",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 7,
+    "totalTime": 880,
+    "rank": 14
+  },
+  {
+    "teamId": 97000058,
+    "teamName": "I73r",
+    "institution": "University of Tsukuba",
+    "problemsSolved": 7,
+    "totalTime": 984,
+    "rank": 15
+  },
+  {
+    "teamId": 97000059,
+    "teamName": "Factorial of Sigma",
+    "institution": "Waseda University",
+    "problemsSolved": 7,
+    "totalTime": 1006,
+    "rank": 16
+  },
+  {
+    "teamId": 97000006,
+    "teamName": "winter_HPK",
+    "institution": "Hokkaido University",
+    "problemsSolved": 7,
+    "totalTime": 1103,
+    "rank": 17
+  },
+  {
+    "teamId": 97000047,
+    "teamName": "RecEight",
+    "institution": "The University of Tokyo",
+    "problemsSolved": 6,
+    "totalTime": 553,
+    "rank": 18
+  },
+  {
+    "teamId": 97000017,
+    "teamName": "Informatical_KU_B-flow",
+    "institution": "Kyoto University",
+    "problemsSolved": 6,
+    "totalTime": 577,
+    "rank": 19
+  },
+  {
+    "teamId": 97000022,
+    "teamName": "NUralNetwork",
+    "institution": "Nagoya University",
+    "problemsSolved": 6,
+    "totalTime": 639,
+    "rank": 20
+  },
+  {
+    "teamId": 97000044,
+    "teamName": "Blue Moon",
+    "institution": "The University of Osaka",
+    "problemsSolved": 6,
+    "totalTime": 676,
+    "rank": 21
+  },
+  {
+    "teamId": 97000025,
+    "teamName": "the stress republic",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 5,
+    "totalTime": 351,
+    "rank": 22
+  },
+  {
+    "teamId": 97000011,
+    "teamName": "zer0shiki",
+    "institution": "Institute of Science Tokyo",
+    "problemsSolved": 5,
+    "totalTime": 485,
+    "rank": 23
+  },
+  {
+    "teamId": 97000034,
+    "teamName": "NYCU_DynamicSegTree",
+    "institution": "National Yang Ming Chiao Tung University",
+    "problemsSolved": 5,
+    "totalTime": 517,
+    "rank": 24
+  },
+  {
+    "teamId": 97000033,
+    "teamName": "NYCU_CartesianTree3",
+    "institution": "National Yang Ming Chiao Tung University",
+    "problemsSolved": 5,
+    "totalTime": 530,
+    "rank": 25
+  },
+  {
+    "teamId": 97000005,
+    "teamName": "Nordseestrasse",
+    "institution": "Hokkaido University",
+    "problemsSolved": 5,
+    "totalTime": 533,
+    "rank": 26
+  },
+  {
+    "teamId": 97000004,
+    "teamName": "GU",
+    "institution": "Gifu University",
+    "problemsSolved": 5,
+    "totalTime": 554,
+    "rank": 27
+  },
+  {
+    "teamId": 97000012,
+    "teamName": "Inner Agent 3",
+    "institution": "Keio University",
+    "problemsSolved": 5,
+    "totalTime": 575,
+    "rank": 28
+  },
+  {
+    "teamId": 97000026,
+    "teamName": "Mulberry Field",
+    "institution": "National Institute of Technology, Gunma College",
+    "problemsSolved": 5,
+    "totalTime": 666,
+    "rank": 29
+  },
+  {
+    "teamId": 97000023,
+    "teamName": "I Love My Life",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 4,
+    "totalTime": 191,
+    "rank": 30
+  },
+  {
+    "teamId": 97000030,
+    "teamName": "Blue Goes Green",
+    "institution": "National Tsing Hua University",
+    "problemsSolved": 4,
+    "totalTime": 263,
+    "rank": 31
+  },
+  {
+    "teamId": 97000038,
+    "teamName": "soundscape",
+    "institution": "Ritsumeikan University",
+    "problemsSolved": 4,
+    "totalTime": 271,
+    "rank": 32
+  },
+  {
+    "teamId": 97000050,
+    "teamName": "Aobayama_GameOver",
+    "institution": "Tohoku University",
+    "problemsSolved": 4,
+    "totalTime": 286,
+    "rank": 33
+  },
+  {
+    "teamId": 97000049,
+    "teamName": "Aobayama_BlueMountain",
+    "institution": "Tohoku University",
+    "problemsSolved": 4,
+    "totalTime": 300,
+    "rank": 34
+  },
+  {
+    "teamId": 97000060,
+    "teamName": "M4ryRose",
+    "institution": "Yokohama National University",
+    "problemsSolved": 4,
+    "totalTime": 312,
+    "rank": 35
+  },
+  {
+    "teamId": 97000002,
+    "teamName": "type-r",
+    "institution": "Chiba University",
+    "problemsSolved": 4,
+    "totalTime": 339,
+    "rank": 36
+  },
+  {
+    "teamId": 97000036,
+    "teamName": "OECU_Programming_Circle",
+    "institution": "Osaka Electro-Communication University",
+    "problemsSolved": 4,
+    "totalTime": 349,
+    "rank": 37
+  },
+  {
+    "teamId": 97000051,
+    "teamName": "Mackee Kick Sign",
+    "institution": "Tokyo Online University",
+    "problemsSolved": 4,
+    "totalTime": 352,
+    "rank": 38
+  },
+  {
+    "teamId": 97000043,
+    "teamName": "CtrlZzz",
+    "institution": "The University of Electro-Communications",
+    "problemsSolved": 4,
+    "totalTime": 359,
+    "rank": 39
+  },
+  {
+    "teamId": 97000003,
+    "teamName": "nyu-in",
+    "institution": "Doshisha University",
+    "problemsSolved": 4,
+    "totalTime": 360,
+    "rank": 40
+  },
+  {
+    "teamId": 97000014,
+    "teamName": "single core",
+    "institution": "Kogakuin University",
+    "problemsSolved": 4,
+    "totalTime": 365,
+    "rank": 41
+  },
+  {
+    "teamId": 97000020,
+    "teamName": "TORA NI TSUBASA",
+    "institution": "Meiji University",
+    "problemsSolved": 4,
+    "totalTime": 373,
+    "rank": 42
+  },
+  {
+    "teamId": 97000040,
+    "teamName": "eieiwo",
+    "institution": "Shizuoka University",
+    "problemsSolved": 4,
+    "totalTime": 398,
+    "rank": 43
+  },
+  {
+    "teamId": 97000031,
+    "teamName": "NTHU_NiuLai",
+    "institution": "National Tsing Hua University",
+    "problemsSolved": 4,
+    "totalTime": 399,
+    "rank": 44
+  },
+  {
+    "teamId": 97000035,
+    "teamName": "PleaseLetUsUseACL",
+    "institution": "Nihon University",
+    "problemsSolved": 4,
+    "totalTime": 410,
+    "rank": 45
+  },
+  {
+    "teamId": 97000057,
+    "teamName": "Authentic_Grid_Salesman_Problems",
+    "institution": "University of Tsukuba",
+    "problemsSolved": 4,
+    "totalTime": 456,
+    "rank": 46
+  },
+  {
+    "teamId": 97000041,
+    "teamName": "public static programming",
+    "institution": "Suzuka National College of Technology",
+    "problemsSolved": 4,
+    "totalTime": 483,
+    "rank": 47
+  },
+  {
+    "teamId": 97000054,
+    "teamName": "one_shot_one_hit",
+    "institution": "Toyota Technological Institute",
+    "problemsSolved": 4,
+    "totalTime": 489,
+    "rank": 48
+  },
+  {
+    "teamId": 97000019,
+    "teamName": "Uni on mind",
+    "institution": "Kyushu Institute of Technology",
+    "problemsSolved": 4,
+    "totalTime": 516,
+    "rank": 49
+  },
+  {
+    "teamId": 97000039,
+    "teamName": "corbeau",
+    "institution": "Shibaura Institute of Technology",
+    "problemsSolved": 4,
+    "totalTime": 522,
+    "rank": 50
+  },
+  {
+    "teamId": 97000037,
+    "teamName": "ZeroDivision",
+    "institution": "Osaka Metropolitan University",
+    "problemsSolved": 4,
+    "totalTime": 739,
+    "rank": 51
+  },
+  {
+    "teamId": 97000052,
+    "teamName": "n0wc0w",
+    "institution": "Tokyo University of Agriculture and Technology",
+    "problemsSolved": 3,
+    "totalTime": 198,
+    "rank": 52
+  },
+  {
+    "teamId": 97000021,
+    "teamName": "NUbies",
+    "institution": "Nagoya University",
+    "problemsSolved": 3,
+    "totalTime": 238,
+    "rank": 53
+  },
+  {
+    "teamId": 97000055,
+    "teamName": "Schroedingers_cats",
+    "institution": "Toyota Technological Institute",
+    "problemsSolved": 3,
+    "totalTime": 243,
+    "rank": 54
+  },
+  {
+    "teamId": 97000007,
+    "teamName": "HUS Lotus",
+    "institution": "Hokkaido University of Science",
+    "problemsSolved": 3,
+    "totalTime": 246,
+    "rank": 55
+  },
+  {
+    "teamId": 97000042,
+    "teamName": "CodeWarriors",
+    "institution": "The University of Electro-Communications",
+    "problemsSolved": 3,
+    "totalTime": 253,
+    "rank": 56
+  },
+  {
+    "teamId": 97000001,
+    "teamName": "AGUro",
+    "institution": "Aoyama Gakuin University",
+    "problemsSolved": 3,
+    "totalTime": 282,
+    "rank": 57
+  },
+  {
+    "teamId": 97000027,
+    "teamName": "Hachi_Oku_Ichi_Nohe_Kosen",
+    "institution": "National Institute of Technology, Hachinohe College",
+    "problemsSolved": 3,
+    "totalTime": 376,
+    "rank": 58
+  },
+  {
+    "teamId": 97000053,
+    "teamName": "jiTUSryokushugi",
+    "institution": "Tokyo University of Science",
+    "problemsSolved": 3,
+    "totalTime": 471,
+    "rank": 59
+  },
+  {
+    "teamId": 97000015,
+    "teamName": "defeat_R",
+    "institution": "Kyoto Sangyo University",
+    "problemsSolved": 3,
+    "totalTime": 506,
+    "rank": 60
+  },
+  {
+    "teamId": 97000028,
+    "teamName": "DEADROCK",
+    "institution": "National Institute of Technology, Ishikawa College",
+    "problemsSolved": 2,
+    "totalTime": 122,
+    "rank": 61
+  }
+]

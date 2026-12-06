@@ -1,28 +1,34 @@
 import { Yokohama as Yokohama2026 } from "../../2026/yokohama/region";
+import { INSTITUTION_REGION_MAP } from "../../institutions/institution";
 import { type Regional, RegionalStatus } from "../../types";
 import {
-  countTeamNames,
   countTeams,
   countUniversities,
   type RegionScoreArgs,
   regionScore,
 } from "../regionScore";
 import prelimsStandings from "./Japan2027OnlineFirstRoundStandings.json";
-import domesticTeams from "./Yokohama2027DomesticTeams.json";
-import foreignTeams from "./Yokohama2027ForeignTeams.json";
+import regionalStandings from "./Yokohama2027Standings.json";
 
-// The 61 teams listed on the contest's live site,
-// https://icpcsec.firebaseapp.com/, on 2026-12-05; icpc.global lists 61
-// accepted teams as well. `domesticTeams` is the 50 teams selected in the
-// domestic round (rules A to D; the team that declined, E, is left out), from
-// https://icpc.jp/2026/domestic/results/, and one more Japanese team that
-// only the live site lists (single core, Kogakuin University).
-// `foreignTeams` is the other 10.
+// TODO replace `regionalStandings` with the official standings once
+// icpc.global publishes them:
+//   node scripts/icpc_global_fetch.mjs standings Yokohama-2027 <this file>
+// Until then it is read off the Yes/No session of the contest broadcast,
+// https://www.youtube.com/watch?v=IgQYtLc1asE, on 2026-12-06. The ranks are
+// as revealed; team ids are the live site's, not icpc.global's, and the
+// winner's solved count and time are as last seen before the reveal ended.
+//
+// `Yokohama2027DomesticTeams.json` and `Yokohama2027ForeignTeams.json` are
+// the team lists announced before the contest, kept as a record.
 
 const JAPAN_REGION_SCORE: RegionScoreArgs = {
-  univs: countUniversities(foreignTeams, domesticTeams),
-  teams: countTeamNames(foreignTeams, domesticTeams),
-  foreignTeams: countTeamNames(foreignTeams),
+  univs: countUniversities(regionalStandings),
+  teams: countTeams(regionalStandings),
+  foreignTeams: countTeams(
+    regionalStandings.filter(
+      (team) => INSTITUTION_REGION_MAP.get(team.institution) !== "JPN",
+    ),
+  ),
   teamsPrelim: countTeams(prelimsStandings),
   univsPrelim: countUniversities(prelimsStandings),
 };
@@ -39,22 +45,19 @@ export const Yokohama: Regional = {
   },
   icpcCode: "Yokohama-2027",
   url: "https://icpc.jp/2026/",
-  status: RegionalStatus.preliminariesFinished,
+  status: RegionalStatus.regionalsFinished,
   score: regionScore(JAPAN_REGION_SCORE),
   scoreDetails: JAPAN_REGION_SCORE,
-  regionalTeams: [...foreignTeams, ...domesticTeams],
+  scoreboard: regionalStandings,
   lastYear: Yokohama2026,
   disclaimer: (
     <>
-      The team list is converted from the contest&rsquo;s live site,{" "}
-      <a href="https://icpcsec.firebaseapp.com/">
-        https://icpcsec.firebaseapp.com/
-      </a>
-      , and from{" "}
-      <a href="https://icpc.jp/2026/domestic/results/">
-        https://icpc.jp/2026/domestic/results/
-      </a>
-      .
+      Scoreboard is not yet published in the ICPC system. It is read off the
+      Yes/No session of the{" "}
+      <a href="https://www.youtube.com/watch?v=IgQYtLc1asE">
+        contest broadcast
+      </a>{" "}
+      on 2026-12-06.
     </>
   ),
 };
