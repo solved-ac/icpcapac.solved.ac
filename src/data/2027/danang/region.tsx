@@ -9,6 +9,7 @@ import {
   regionScore,
 } from "../regionScore";
 import domesticTeams from "./Danang2027DomesticTeams.json";
+import foreignTeams from "./Danang2027ForeignTeams.json";
 import prelimsStandings from "./Vietnam2027NationalScoreboard.json";
 
 const VIETNAM_PRELIM_TEAMS = prelimsStandings.filter(
@@ -19,20 +20,15 @@ const VIETNAM_PRELIM_TEAMS = prelimsStandings.filter(
 // the list of 13 November 2026 on
 // https://www.olp.vn/icpc-asia-việt-nam/đăng-ký-icpc-vietnam, with
 // institution names as icpc.global spells them in the national standings.
-// The list marks 20 of them as taken from the waiting list. icpc.global
-// lists 103 domestic teams accepted as of 2026-12-06.
-
-// Foreign teams accepted on icpc.global as of 2026-12-06 (registration
-// closed on 2026-12-01). Their names are not public.
-const FOREIGN_TEAMS_ACCEPTED = 33;
-// Last season the foreign teams at the five sites came from about two
-// universities for every three teams.
-const FOREIGN_UNIVS_ESTIMATE = 22;
+// The list marks 20 of them as taken from the waiting list.
+//
+// `foreignTeams` is the 33 foreign teams on the contest scoreboard,
+// https://icpc.vnoi.info/contest/icpc/ranking/, on 2026-12-11.
 
 const VIETNAM_REGION_SCORE: RegionScoreArgs = {
-  univs: countUniversities(domesticTeams) + FOREIGN_UNIVS_ESTIMATE,
-  teams: countTeamNames(domesticTeams) + FOREIGN_TEAMS_ACCEPTED,
-  foreignTeams: FOREIGN_TEAMS_ACCEPTED,
+  univs: countUniversities(domesticTeams, foreignTeams),
+  teams: countTeamNames(domesticTeams, foreignTeams),
+  foreignTeams: countTeamNames(foreignTeams),
   teamsPrelim: countTeams(VIETNAM_PRELIM_TEAMS),
   univsPrelim: countUniversities(VIETNAM_PRELIM_TEAMS),
 };
@@ -53,7 +49,7 @@ export const Danang: Regional = {
   status: RegionalStatus.preliminariesFinished,
   score: regionScore(VIETNAM_REGION_SCORE),
   scoreDetails: VIETNAM_REGION_SCORE,
-  regionalTeams: domesticTeams,
+  regionalTeams: [...domesticTeams, ...foreignTeams],
   lastYear: HCMC2026,
   disclaimer: (
     <>
@@ -61,10 +57,12 @@ export const Danang: Regional = {
       <a href="https://www.olp.vn/icpc-asia-việt-nam/đăng-ký-icpc-vietnam">
         olp.vn
       </a>
-      . The foreign teams are not announced: the site score counts the{" "}
-      {FOREIGN_TEAMS_ACCEPTED} foreign teams accepted on icpc.global, from an
-      estimated {FOREIGN_UNIVS_ESTIMATE} universities. The preliminary counts
-      are from the official standings of the 2026 Vietnam National Contest.
+      , and the foreign team list from the{" "}
+      <a href="https://icpc.vnoi.info/contest/icpc/ranking/">
+        contest scoreboard
+      </a>
+      . The preliminary counts are from the official standings of the 2026
+      Vietnam National Contest.
     </>
   ),
 };
