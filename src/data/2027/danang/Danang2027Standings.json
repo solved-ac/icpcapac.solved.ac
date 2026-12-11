@@ -1,0 +1,1090 @@
+[
+  {
+    "teamId": 98000084,
+    "teamName": "CCXX",
+    "institution": "The University of Tokyo",
+    "problemsSolved": 9,
+    "totalTime": 943,
+    "rank": 1
+  },
+  {
+    "teamId": 98000010,
+    "teamName": "Jobless",
+    "institution": "National University of Singapore",
+    "problemsSolved": 9,
+    "totalTime": 1011,
+    "rank": 2
+  },
+  {
+    "teamId": 98000048,
+    "teamName": "marvin_marvin",
+    "institution": "National University of Singapore",
+    "problemsSolved": 8,
+    "totalTime": 949,
+    "rank": 3
+  },
+  {
+    "teamId": 98000067,
+    "teamName": "Submit and Pray",
+    "institution": "Chulalongkorn University",
+    "problemsSolved": 8,
+    "totalTime": 991,
+    "rank": 4
+  },
+  {
+    "teamId": 98000078,
+    "teamName": "LCAaww",
+    "institution": "KAIST",
+    "problemsSolved": 8,
+    "totalTime": 1013,
+    "rank": 5
+  },
+  {
+    "teamId": 98000130,
+    "teamName": "HCMUS-Tranquillitatis",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 8,
+    "totalTime": 1176,
+    "rank": 6
+  },
+  {
+    "teamId": 98000111,
+    "teamName": "HCMUS-StarterTrio",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 8,
+    "totalTime": 1186,
+    "rank": 7
+  },
+  {
+    "teamId": 98000060,
+    "teamName": "200 OK",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 8,
+    "totalTime": 1361,
+    "rank": 8
+  },
+  {
+    "teamId": 98000117,
+    "teamName": "UIT.DKH",
+    "institution": "University of Information Technology - Vietnam National University HCM",
+    "problemsSolved": 7,
+    "totalTime": 718,
+    "rank": 9
+  },
+  {
+    "teamId": 98000089,
+    "teamName": "FPTU Worry King",
+    "institution": "FPT University",
+    "problemsSolved": 7,
+    "totalTime": 722,
+    "rank": 10
+  },
+  {
+    "teamId": 98000119,
+    "teamName": "cay ko cần bánh",
+    "institution": "National University of Singapore",
+    "problemsSolved": 7,
+    "totalTime": 757,
+    "rank": 11
+  },
+  {
+    "teamId": 98000091,
+    "teamName": "the stress republic",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 7,
+    "totalTime": 811,
+    "rank": 12
+  },
+  {
+    "teamId": 98000135,
+    "teamName": "HCMUS-Integrity",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 7,
+    "totalTime": 818,
+    "rank": 13
+  },
+  {
+    "teamId": 98000083,
+    "teamName": "Informatical_KU_B-flow",
+    "institution": "Kyoto University",
+    "problemsSolved": 7,
+    "totalTime": 911,
+    "rank": 14
+  },
+  {
+    "teamId": 98000008,
+    "teamName": "UIT.KHQ.TheUnkillableDemonKings",
+    "institution": "University of Information Technology - Vietnam National University HCM",
+    "problemsSolved": 7,
+    "totalTime": 927,
+    "rank": 15
+  },
+  {
+    "teamId": 98000086,
+    "teamName": "EndField",
+    "institution": "Korea University",
+    "problemsSolved": 7,
+    "totalTime": 956,
+    "rank": 16
+  },
+  {
+    "teamId": 98000109,
+    "teamName": "405 Method Not Allowed",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 7,
+    "totalTime": 958,
+    "rank": 17
+  },
+  {
+    "teamId": 98000095,
+    "teamName": "something random about 249",
+    "institution": "National University of Singapore",
+    "problemsSolved": 7,
+    "totalTime": 1051,
+    "rank": 18
+  },
+  {
+    "teamId": 98000007,
+    "teamName": "HCMUS-NoMercy",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 7,
+    "totalTime": 1094,
+    "rank": 19
+  },
+  {
+    "teamId": 98000120,
+    "teamName": "Infinitesimal",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 7,
+    "totalTime": 1103,
+    "rank": 20
+  },
+  {
+    "teamId": 98000001,
+    "teamName": "HUST VGA",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 7,
+    "totalTime": 1155,
+    "rank": 21
+  },
+  {
+    "teamId": 98000071,
+    "teamName": "Agemasen",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 7,
+    "totalTime": 1240,
+    "rank": 22
+  },
+  {
+    "teamId": 98000043,
+    "teamName": "PTIT. Battle Cats",
+    "institution": "Posts and Telecommunications Institute of Technology, HN",
+    "problemsSolved": 7,
+    "totalTime": 1273,
+    "rank": 23
+  },
+  {
+    "teamId": 98000009,
+    "teamName": "fami",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 7,
+    "totalTime": 1318,
+    "rank": 24
+  },
+  {
+    "teamId": 98000035,
+    "teamName": "ist_members",
+    "institution": "The University of Tokyo",
+    "problemsSolved": 6,
+    "totalTime": 606,
+    "rank": 25
+  },
+  {
+    "teamId": 98000126,
+    "teamName": "Huder erchuud",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 6,
+    "totalTime": 677,
+    "rank": 26
+  },
+  {
+    "teamId": 98000131,
+    "teamName": "HungHuyDuyFamily",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 6,
+    "totalTime": 722,
+    "rank": 27
+  },
+  {
+    "teamId": 98000020,
+    "teamName": "NEU. dd if=/dev/random of=/dev/sda",
+    "institution": "National Economics University",
+    "problemsSolved": 6,
+    "totalTime": 748,
+    "rank": 28
+  },
+  {
+    "teamId": 98000122,
+    "teamName": "3637",
+    "institution": "National University of Singapore",
+    "problemsSolved": 6,
+    "totalTime": 792,
+    "rank": 29
+  },
+  {
+    "teamId": 98000136,
+    "teamName": "302 Found",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 6,
+    "totalTime": 873,
+    "rank": 30
+  },
+  {
+    "teamId": 98000052,
+    "teamName": "410 Gone",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 6,
+    "totalTime": 895,
+    "rank": 31
+  },
+  {
+    "teamId": 98000068,
+    "teamName": "iceberg",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 6,
+    "totalTime": 902,
+    "rank": 32
+  },
+  {
+    "teamId": 98000075,
+    "teamName": "BKDN.DSU_HanhTrinhTimBo",
+    "institution": "University of Science and Technology - The University of Danang",
+    "problemsSolved": 6,
+    "totalTime": 928,
+    "rank": 33
+  },
+  {
+    "teamId": 98000014,
+    "teamName": "ttait",
+    "institution": "Pusan National University",
+    "problemsSolved": 6,
+    "totalTime": 959,
+    "rank": 34
+  },
+  {
+    "teamId": 98000123,
+    "teamName": "HCMUT Kaitou Kid",
+    "institution": "Ho Chi Minh City University of Technology",
+    "problemsSolved": 6,
+    "totalTime": 992,
+    "rank": 35
+  },
+  {
+    "teamId": 98000003,
+    "teamName": "504 Gateway Timeout",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 6,
+    "totalTime": 1057,
+    "rank": 36
+  },
+  {
+    "teamId": 98000064,
+    "teamName": "UIT.KNT.PotentialTeam",
+    "institution": "University of Information Technology - Vietnam National University HCM",
+    "problemsSolved": 6,
+    "totalTime": 1124,
+    "rank": 37
+  },
+  {
+    "teamId": 98000028,
+    "teamName": "PTIT. The Last Error",
+    "institution": "Posts and Telecommunications Institute of Technology, HN",
+    "problemsSolved": 6,
+    "totalTime": 1142,
+    "rank": 38
+  },
+  {
+    "teamId": 98000076,
+    "teamName": "PTIT. ThreeSum",
+    "institution": "Posts and Telecommunications Institute of Technology, HN",
+    "problemsSolved": 6,
+    "totalTime": 1416,
+    "rank": 39
+  },
+  {
+    "teamId": 98000033,
+    "teamName": "Absolute Cinema.mkv",
+    "institution": "BINUS University",
+    "problemsSolved": 5,
+    "totalTime": 508,
+    "rank": 40
+  },
+  {
+    "teamId": 98000062,
+    "teamName": "HCMUS-NguoiTinhMuaDong",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 5,
+    "totalTime": 578,
+    "rank": 41
+  },
+  {
+    "teamId": 98000128,
+    "teamName": "I See PC",
+    "institution": "Singapore Management University",
+    "problemsSolved": 5,
+    "totalTime": 608,
+    "rank": 42
+  },
+  {
+    "teamId": 98000012,
+    "teamName": "Retired",
+    "institution": "National University of Singapore",
+    "problemsSolved": 5,
+    "totalTime": 654,
+    "rank": 43
+  },
+  {
+    "teamId": 98000100,
+    "teamName": "VinEnsure",
+    "institution": "VinUniversity",
+    "problemsSolved": 5,
+    "totalTime": 659,
+    "rank": 44
+  },
+  {
+    "teamId": 98000129,
+    "teamName": "BKDN.PatrickJanes",
+    "institution": "University of Science and Technology - The University of Danang",
+    "problemsSolved": 5,
+    "totalTime": 706,
+    "rank": 45
+  },
+  {
+    "teamId": 98000110,
+    "teamName": "Tay_Limit_Exceeded",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 5,
+    "totalTime": 711,
+    "rank": 46
+  },
+  {
+    "teamId": 98000022,
+    "teamName": "UIT.BDD.BeyondDarkestDimensions",
+    "institution": "University of Information Technology - Vietnam National University HCM",
+    "problemsSolved": 5,
+    "totalTime": 725,
+    "rank": 47
+  },
+  {
+    "teamId": 98000105,
+    "teamName": "Ma Gaming",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 5,
+    "totalTime": 728,
+    "rank": 48
+  },
+  {
+    "teamId": 98000073,
+    "teamName": "HUS.HAD",
+    "institution": "Hanoi University of Science",
+    "problemsSolved": 5,
+    "totalTime": 729,
+    "rank": 49
+  },
+  {
+    "teamId": 98000102,
+    "teamName": "UIT.VTS.VinamilkTeaSnack",
+    "institution": "University of Information Technology - Vietnam National University HCM",
+    "problemsSolved": 5,
+    "totalTime": 732,
+    "rank": 50
+  },
+  {
+    "teamId": 98000097,
+    "teamName": "HCMUS-Placeholder",
+    "institution": "University of Science, VNU-HCM",
+    "problemsSolved": 5,
+    "totalTime": 781,
+    "rank": 51
+  },
+  {
+    "teamId": 98000103,
+    "teamName": "AnyaSpyAC",
+    "institution": "Chiang Mai University",
+    "problemsSolved": 5,
+    "totalTime": 786,
+    "rank": 52
+  },
+  {
+    "teamId": 98000039,
+    "teamName": "Domain Expansion: Infinite Penalty₍^. .^₎ ⟆",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 5,
+    "totalTime": 858,
+    "rank": 53
+  },
+  {
+    "teamId": 98000006,
+    "teamName": "I Love My Life",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 4,
+    "totalTime": 390,
+    "rank": 54
+  },
+  {
+    "teamId": 98000063,
+    "teamName": "4.5 ★★★★⯪ (777☘ reviews) ☺",
+    "institution": "Singapore University of Technology and Design",
+    "problemsSolved": 4,
+    "totalTime": 428,
+    "rank": 55
+  },
+  {
+    "teamId": 98000121,
+    "teamName": "FPTU LastChance",
+    "institution": "FPT University",
+    "problemsSolved": 4,
+    "totalTime": 483,
+    "rank": 56
+  },
+  {
+    "teamId": 98000051,
+    "teamName": "2bear1cat",
+    "institution": "National University of Singapore",
+    "problemsSolved": 4,
+    "totalTime": 510,
+    "rank": 57
+  },
+  {
+    "teamId": 98000085,
+    "teamName": "101 Switching Protocols",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 4,
+    "totalTime": 531,
+    "rank": 58
+  },
+  {
+    "teamId": 98000036,
+    "teamName": "521 Web Server Is Down",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 4,
+    "totalTime": 572,
+    "rank": 59
+  },
+  {
+    "teamId": 98000093,
+    "teamName": "=w=",
+    "institution": "Chulalongkorn University",
+    "problemsSolved": 4,
+    "totalTime": 578,
+    "rank": 60
+  },
+  {
+    "teamId": 98000133,
+    "teamName": "PPA_CodeOps",
+    "institution": "People's Police Academy",
+    "problemsSolved": 4,
+    "totalTime": 578,
+    "rank": 61
+  },
+  {
+    "teamId": 98000031,
+    "teamName": "PYN Particles",
+    "institution": "Nanyang Technological University",
+    "problemsSolved": 4,
+    "totalTime": 579,
+    "rank": 62
+  },
+  {
+    "teamId": 98000066,
+    "teamName": "IUH.TheEliteCoconut",
+    "institution": "Industrial University of HoChiMinh City",
+    "problemsSolved": 4,
+    "totalTime": 611,
+    "rank": 63
+  },
+  {
+    "teamId": 98000016,
+    "teamName": "soundscape",
+    "institution": "Ritsumeikan University",
+    "problemsSolved": 4,
+    "totalTime": 656,
+    "rank": 64
+  },
+  {
+    "teamId": 98000108,
+    "teamName": "MTA_VnArmy",
+    "institution": "Military Technical Academy",
+    "problemsSolved": 4,
+    "totalTime": 656,
+    "rank": 65
+  },
+  {
+    "teamId": 98000079,
+    "teamName": "UIT.BTC.Bitcon",
+    "institution": "University of Information Technology - Vietnam National University HCM",
+    "problemsSolved": 4,
+    "totalTime": 676,
+    "rank": 66
+  },
+  {
+    "teamId": 98000053,
+    "teamName": "HCMUT Penguinness",
+    "institution": "Ho Chi Minh City University of Technology",
+    "problemsSolved": 4,
+    "totalTime": 726,
+    "rank": 67
+  },
+  {
+    "teamId": 98000099,
+    "teamName": "HCMUT HDD4869",
+    "institution": "Ho Chi Minh City University of Technology",
+    "problemsSolved": 4,
+    "totalTime": 742,
+    "rank": 68
+  },
+  {
+    "teamId": 98000005,
+    "teamName": "TCU-04",
+    "institution": "TeleCommunications University",
+    "problemsSolved": 4,
+    "totalTime": 788,
+    "rank": 69
+  },
+  {
+    "teamId": 98000050,
+    "teamName": "HDU.DARK_KNIGHT",
+    "institution": "Hongduc University",
+    "problemsSolved": 4,
+    "totalTime": 864,
+    "rank": 70
+  },
+  {
+    "teamId": 98000088,
+    "teamName": "CTU.StayHard",
+    "institution": "Can Tho University",
+    "problemsSolved": 3,
+    "totalTime": 198,
+    "rank": 71
+  },
+  {
+    "teamId": 98000004,
+    "teamName": "scc",
+    "institution": "National University of Singapore",
+    "problemsSolved": 3,
+    "totalTime": 253,
+    "rank": 72
+  },
+  {
+    "teamId": 98000026,
+    "teamName": "ckfastcode",
+    "institution": "Singapore University of Technology and Design",
+    "problemsSolved": 3,
+    "totalTime": 297,
+    "rank": 73
+  },
+  {
+    "teamId": 98000047,
+    "teamName": "to Advance Knowledge for AC",
+    "institution": "University of Aizu",
+    "problemsSolved": 3,
+    "totalTime": 335,
+    "rank": 74
+  },
+  {
+    "teamId": 98000114,
+    "teamName": "PKA-Nevegon",
+    "institution": "Phenikaa University",
+    "problemsSolved": 3,
+    "totalTime": 356,
+    "rank": 75
+  },
+  {
+    "teamId": 98000112,
+    "teamName": "403 Forbidden",
+    "institution": "University of Engineering and Technology - VNU",
+    "problemsSolved": 3,
+    "totalTime": 363,
+    "rank": 76
+  },
+  {
+    "teamId": 98000101,
+    "teamName": "BKDN.Fortunati",
+    "institution": "University of Science and Technology - The University of Danang",
+    "problemsSolved": 3,
+    "totalTime": 376,
+    "rank": 77
+  },
+  {
+    "teamId": 98000018,
+    "teamName": "HCMUT Chomusuke",
+    "institution": "Ho Chi Minh City University of Technology",
+    "problemsSolved": 3,
+    "totalTime": 393,
+    "rank": 78
+  },
+  {
+    "teamId": 98000023,
+    "teamName": "MTA_TheVictalmost",
+    "institution": "Military Technical Academy",
+    "problemsSolved": 3,
+    "totalTime": 435,
+    "rank": 79
+  },
+  {
+    "teamId": 98000124,
+    "teamName": "PTIT. six seven",
+    "institution": "Posts and Telecommunications Institute of Technology, HN",
+    "problemsSolved": 3,
+    "totalTime": 456,
+    "rank": 80
+  },
+  {
+    "teamId": 98000002,
+    "teamName": "FPTU HCM Egorithm",
+    "institution": "FPT University",
+    "problemsSolved": 3,
+    "totalTime": 465,
+    "rank": 81
+  },
+  {
+    "teamId": 98000061,
+    "teamName": "FPTU Galacticos",
+    "institution": "FPT University",
+    "problemsSolved": 3,
+    "totalTime": 494,
+    "rank": 82
+  },
+  {
+    "teamId": 98000115,
+    "teamName": "nomad",
+    "institution": "University of Aizu",
+    "problemsSolved": 3,
+    "totalTime": 562,
+    "rank": 83
+  },
+  {
+    "teamId": 98000104,
+    "teamName": "VKU.TLE_WA_CE",
+    "institution": "The University of Danang, Vietnam-Korea University of ICT",
+    "problemsSolved": 3,
+    "totalTime": 566,
+    "rank": 84
+  },
+  {
+    "teamId": 98000116,
+    "teamName": "ONEtoINF",
+    "institution": "People's Security Academy",
+    "problemsSolved": 3,
+    "totalTime": 597,
+    "rank": 85
+  },
+  {
+    "teamId": 98000094,
+    "teamName": "FPTU Planche",
+    "institution": "FPT University",
+    "problemsSolved": 2,
+    "totalTime": 59,
+    "rank": 86
+  },
+  {
+    "teamId": 98000029,
+    "teamName": "FPTU HCM SRO",
+    "institution": "FPT University",
+    "problemsSolved": 2,
+    "totalTime": 60,
+    "rank": 87
+  },
+  {
+    "teamId": 98000056,
+    "teamName": "FPTU CT - Context Window Overflow",
+    "institution": "FPT University",
+    "problemsSolved": 2,
+    "totalTime": 68,
+    "rank": 88
+  },
+  {
+    "teamId": 98000098,
+    "teamName": "PPU_Tri_tue_vo_san",
+    "institution": "People's Police University",
+    "problemsSolved": 2,
+    "totalTime": 76,
+    "rank": 89
+  },
+  {
+    "teamId": 98000030,
+    "teamName": "UTC2_Universe",
+    "institution": "University of Transport and Communications, Campus in Ho Chi Minh City",
+    "problemsSolved": 2,
+    "totalTime": 86,
+    "rank": 90
+  },
+  {
+    "teamId": 98000125,
+    "teamName": "HCMUE.Secours_loops",
+    "institution": "Ho Chi Minh City University of Education",
+    "problemsSolved": 2,
+    "totalTime": 88,
+    "rank": 91
+  },
+  {
+    "teamId": 98000134,
+    "teamName": "UTH.TheAmateurs",
+    "institution": "University of Transport in Ho Chi Minh City",
+    "problemsSolved": 2,
+    "totalTime": 94,
+    "rank": 92
+  },
+  {
+    "teamId": 98000037,
+    "teamName": "HUS.KC",
+    "institution": "Hanoi University of Science",
+    "problemsSolved": 2,
+    "totalTime": 104,
+    "rank": 93
+  },
+  {
+    "teamId": 98000055,
+    "teamName": "VKU.myquanggangonlam",
+    "institution": "The University of Danang, Vietnam-Korea University of ICT",
+    "problemsSolved": 2,
+    "totalTime": 114,
+    "rank": 94
+  },
+  {
+    "teamId": 98000058,
+    "teamName": "HNMU_2026",
+    "institution": "Hanoi Metropolitan University",
+    "problemsSolved": 2,
+    "totalTime": 114,
+    "rank": 95
+  },
+  {
+    "teamId": 98000096,
+    "teamName": "SIU_Sirocco",
+    "institution": "The Saigon International University",
+    "problemsSolved": 2,
+    "totalTime": 115,
+    "rank": 96
+  },
+  {
+    "teamId": 98000027,
+    "teamName": "#include<seg_tree>",
+    "institution": "National Cheng Kung University",
+    "problemsSolved": 2,
+    "totalTime": 131,
+    "rank": 97
+  },
+  {
+    "teamId": 98000021,
+    "teamName": "HaUI.Champion",
+    "institution": "Hanoi University of Industry",
+    "problemsSolved": 2,
+    "totalTime": 137,
+    "rank": 98
+  },
+  {
+    "teamId": 98000038,
+    "teamName": "TriPle-P",
+    "institution": "Chiang Mai University",
+    "problemsSolved": 2,
+    "totalTime": 148,
+    "rank": 99
+  },
+  {
+    "teamId": 98000080,
+    "teamName": "EIU.GaoPink",
+    "institution": "Eastern International University",
+    "problemsSolved": 2,
+    "totalTime": 153,
+    "rank": 100
+  },
+  {
+    "teamId": 98000046,
+    "teamName": "TLU.stars_and_bars",
+    "institution": "Thuyloi University",
+    "problemsSolved": 2,
+    "totalTime": 155,
+    "rank": 101
+  },
+  {
+    "teamId": 98000074,
+    "teamName": "The Thirty-Six Stratagems",
+    "institution": "HCM University of Agriculture and Forestry",
+    "problemsSolved": 2,
+    "totalTime": 164,
+    "rank": 102
+  },
+  {
+    "teamId": 98000025,
+    "teamName": "HCMUE.Wolf_Alpha",
+    "institution": "Ho Chi Minh City University of Education",
+    "problemsSolved": 2,
+    "totalTime": 164,
+    "rank": 102
+  },
+  {
+    "teamId": 98000015,
+    "teamName": "PPU_TLE05",
+    "institution": "People's Police University",
+    "problemsSolved": 2,
+    "totalTime": 173,
+    "rank": 104
+  },
+  {
+    "teamId": 98000042,
+    "teamName": "UTH.lastchance",
+    "institution": "University of Transport in Ho Chi Minh City",
+    "problemsSolved": 2,
+    "totalTime": 199,
+    "rank": 105
+  },
+  {
+    "teamId": 98000011,
+    "teamName": "NEU. Apexlc",
+    "institution": "National Economics University",
+    "problemsSolved": 2,
+    "totalTime": 200,
+    "rank": 106
+  },
+  {
+    "teamId": 98000024,
+    "teamName": "UTE_CongNgheSo",
+    "institution": "The University of Danang - University of Technology and Education",
+    "problemsSolved": 2,
+    "totalTime": 205,
+    "rank": 107
+  },
+  {
+    "teamId": 98000040,
+    "teamName": "VKU.MasterOfJars",
+    "institution": "The University of Danang, Vietnam-Korea University of ICT",
+    "problemsSolved": 2,
+    "totalTime": 214,
+    "rank": 108
+  },
+  {
+    "teamId": 98000070,
+    "teamName": "FUV_Crescent",
+    "institution": "Fulbright University Vietnam",
+    "problemsSolved": 2,
+    "totalTime": 216,
+    "rank": 109
+  },
+  {
+    "teamId": 98000044,
+    "teamName": "FUV_Opus-5.5",
+    "institution": "Fulbright University Vietnam",
+    "problemsSolved": 2,
+    "totalTime": 245,
+    "rank": 110
+  },
+  {
+    "teamId": 98000081,
+    "teamName": "VinTayj",
+    "institution": "VinUniversity",
+    "problemsSolved": 2,
+    "totalTime": 249,
+    "rank": 111
+  },
+  {
+    "teamId": 98000090,
+    "teamName": "NEU. hvt is the best",
+    "institution": "National Economics University",
+    "problemsSolved": 2,
+    "totalTime": 254,
+    "rank": 112
+  },
+  {
+    "teamId": 98000049,
+    "teamName": "BKDN.Pioneer",
+    "institution": "University of Science and Technology - The University of Danang",
+    "problemsSolved": 2,
+    "totalTime": 258,
+    "rank": 113
+  },
+  {
+    "teamId": 98000106,
+    "teamName": "QNU.Omega",
+    "institution": "Quynhon University",
+    "problemsSolved": 2,
+    "totalTime": 261,
+    "rank": 114
+  },
+  {
+    "teamId": 98000077,
+    "teamName": "NTU.NHD.TamThaiTu",
+    "institution": "Nha Trang University",
+    "problemsSolved": 2,
+    "totalTime": 266,
+    "rank": 115
+  },
+  {
+    "teamId": 98000034,
+    "teamName": "BKCypher",
+    "institution": "Hanoi University of Science and Technology",
+    "problemsSolved": 2,
+    "totalTime": 278,
+    "rank": 116
+  },
+  {
+    "teamId": 98000132,
+    "teamName": "UEH.mithixn",
+    "institution": "University of Economics Ho Chi Minh City",
+    "problemsSolved": 2,
+    "totalTime": 281,
+    "rank": 117
+  },
+  {
+    "teamId": 98000092,
+    "teamName": "PTIT HCM.epsilon_version",
+    "institution": "Posts and Telecommunications Institute of Technology, HCMC",
+    "problemsSolved": 2,
+    "totalTime": 310,
+    "rank": 118
+  },
+  {
+    "teamId": 98000082,
+    "teamName": "MTA_STEALMINDS",
+    "institution": "Military Technical Academy",
+    "problemsSolved": 2,
+    "totalTime": 341,
+    "rank": 119
+  },
+  {
+    "teamId": 98000069,
+    "teamName": "HCMUTE.AISlop",
+    "institution": "HCMC University of Technology and Engineering",
+    "problemsSolved": 2,
+    "totalTime": 349,
+    "rank": 120
+  },
+  {
+    "teamId": 98000041,
+    "teamName": "HCMUTE.GoiCaNamO",
+    "institution": "HCMC University of Technology and Engineering",
+    "problemsSolved": 2,
+    "totalTime": 352,
+    "rank": 121
+  },
+  {
+    "teamId": 98000032,
+    "teamName": "FTU Knights 1",
+    "institution": "Foreign Trade University",
+    "problemsSolved": 2,
+    "totalTime": 372,
+    "rank": 122
+  },
+  {
+    "teamId": 98000113,
+    "teamName": "UTC_Vertex",
+    "institution": "University of Transport and Communications",
+    "problemsSolved": 2,
+    "totalTime": 375,
+    "rank": 123
+  },
+  {
+    "teamId": 98000087,
+    "teamName": "PPA_HexGuard",
+    "institution": "People's Police Academy",
+    "problemsSolved": 2,
+    "totalTime": 377,
+    "rank": 124
+  },
+  {
+    "teamId": 98000054,
+    "teamName": "TDMU_MOBIUS",
+    "institution": "Thu Dau Mot University",
+    "problemsSolved": 2,
+    "totalTime": 379,
+    "rank": 125
+  },
+  {
+    "teamId": 98000057,
+    "teamName": "MTA_N94",
+    "institution": "Military Technical Academy",
+    "problemsSolved": 2,
+    "totalTime": 423,
+    "rank": 126
+  },
+  {
+    "teamId": 98000065,
+    "teamName": "cout-What1s",
+    "institution": "Chiang Mai University",
+    "problemsSolved": 2,
+    "totalTime": 452,
+    "rank": 127
+  },
+  {
+    "teamId": 98000019,
+    "teamName": "UMT.FindingSoraino",
+    "institution": "University of Management and Technology, Ho Chi Minh City",
+    "problemsSolved": 2,
+    "totalTime": 471,
+    "rank": 128
+  },
+  {
+    "teamId": 98000118,
+    "teamName": "IUH.AquarFamily",
+    "institution": "Industrial University of HoChiMinh City",
+    "problemsSolved": 1,
+    "totalTime": 10,
+    "rank": 129
+  },
+  {
+    "teamId": 98000013,
+    "teamName": "HUIT.3_chu_dom_dom",
+    "institution": "Ho Chi Minh City University of Industry and Trade",
+    "problemsSolved": 1,
+    "totalTime": 11,
+    "rank": 130
+  },
+  {
+    "teamId": 98000059,
+    "teamName": "BelieveMe",
+    "institution": "Saigon University",
+    "problemsSolved": 1,
+    "totalTime": 13,
+    "rank": 131
+  },
+  {
+    "teamId": 98000127,
+    "teamName": "FPTU HCM GreatBioHuman",
+    "institution": "FPT University",
+    "problemsSolved": 1,
+    "totalTime": 22,
+    "rank": 132
+  },
+  {
+    "teamId": 98000072,
+    "teamName": "Navy",
+    "institution": "Naval Academy",
+    "problemsSolved": 1,
+    "totalTime": 24,
+    "rank": 133
+  },
+  {
+    "teamId": 98000017,
+    "teamName": "HaUI.J4F",
+    "institution": "Hanoi University of Industry",
+    "problemsSolved": 1,
+    "totalTime": 28,
+    "rank": 134
+  },
+  {
+    "teamId": 98000045,
+    "teamName": "BaKhi_HUSC",
+    "institution": "Hue University of Science",
+    "problemsSolved": 1,
+    "totalTime": 60,
+    "rank": 135
+  },
+  {
+    "teamId": 98000107,
+    "teamName": "Duy Tan T1",
+    "institution": "Duy Tan University",
+    "problemsSolved": 1,
+    "totalTime": 174,
+    "rank": 136
+  }
+]

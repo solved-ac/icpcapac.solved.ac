@@ -1,34 +1,43 @@
 import { HCMC as HCMC2026 } from "../../2026/hcmc/region";
-import { isVNMHighSchool } from "../../institutions/institution";
+import {
+  INSTITUTION_REGION_MAP,
+  isVNMHighSchool,
+} from "../../institutions/institution";
 import { type Regional, RegionalStatus } from "../../types";
 import {
-  countTeamNames,
   countTeams,
   countUniversities,
   type RegionScoreArgs,
   regionScore,
 } from "../regionScore";
-import domesticTeams from "./Danang2027DomesticTeams.json";
-import foreignTeams from "./Danang2027ForeignTeams.json";
+import regionalStandings from "./Danang2027Standings.json";
 import prelimsStandings from "./Vietnam2027NationalScoreboard.json";
 
 const VIETNAM_PRELIM_TEAMS = prelimsStandings.filter(
   (team) => !isVNMHighSchool(team.institution),
 );
 
-// `domesticTeams` is the 104 teams selected from the national contest, from
-// the list of 13 November 2026 on
-// https://www.olp.vn/icpc-asia-việt-nam/đăng-ký-icpc-vietnam, with
-// institution names as icpc.global spells them in the national standings.
-// The list marks 20 of them as taken from the waiting list.
+// TODO replace `regionalStandings` with the official standings once
+// icpc.global publishes them:
+//   node scripts/icpc_global_fetch.mjs standings HCMC-2027 <this file>
+// Until then it is the frozen scoreboard of the contest,
+// https://icpc.vnoi.info/contest/icpc/ranking/, with the submissions of the
+// last hour as revealed in the closing ceremony broadcast on 2026-12-11.
+// Team ids are the judge's, not icpc.global's.
 //
-// `foreignTeams` is the 33 foreign teams on the contest scoreboard,
-// https://icpc.vnoi.info/contest/icpc/ranking/, on 2026-12-11.
+// `Danang2027DomesticTeams.json` (the list of 13 November 2026 on
+// https://www.olp.vn/icpc-asia-việt-nam/đăng-ký-icpc-vietnam) and
+// `Danang2027ForeignTeams.json` are the team lists from before the results,
+// kept as a record.
 
 const VIETNAM_REGION_SCORE: RegionScoreArgs = {
-  univs: countUniversities(domesticTeams, foreignTeams),
-  teams: countTeamNames(domesticTeams, foreignTeams),
-  foreignTeams: countTeamNames(foreignTeams),
+  univs: countUniversities(regionalStandings),
+  teams: countTeams(regionalStandings),
+  foreignTeams: countTeams(
+    regionalStandings.filter(
+      (team) => INSTITUTION_REGION_MAP.get(team.institution) !== "VNM",
+    ),
+  ),
   teamsPrelim: countTeams(VIETNAM_PRELIM_TEAMS),
   univsPrelim: countUniversities(VIETNAM_PRELIM_TEAMS),
 };
@@ -46,23 +55,19 @@ export const Danang: Regional = {
   },
   icpcCode: "HCMC-2027",
   url: "https://acm-icpc.olp.vn/",
-  status: RegionalStatus.preliminariesFinished,
+  status: RegionalStatus.regionalsFinished,
   score: regionScore(VIETNAM_REGION_SCORE),
   scoreDetails: VIETNAM_REGION_SCORE,
-  regionalTeams: [...domesticTeams, ...foreignTeams],
+  scoreboard: regionalStandings,
   lastYear: HCMC2026,
   disclaimer: (
     <>
-      The domestic team list is converted from the list of 13 November 2026 on{" "}
-      <a href="https://www.olp.vn/icpc-asia-việt-nam/đăng-ký-icpc-vietnam">
-        olp.vn
-      </a>
-      , and the foreign team list from the{" "}
+      Scoreboard is not yet published in the ICPC system. It is converted from
+      the frozen standings at{" "}
       <a href="https://icpc.vnoi.info/contest/icpc/ranking/">
-        contest scoreboard
-      </a>
-      . The preliminary counts are from the official standings of the 2026
-      Vietnam National Contest.
+        https://icpc.vnoi.info/contest/icpc/ranking/
+      </a>{" "}
+      and the reveal in the closing ceremony broadcast on 2026-12-11.
     </>
   ),
 };
