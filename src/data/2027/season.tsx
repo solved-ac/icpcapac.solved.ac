@@ -66,6 +66,17 @@ export const season2027: Season = {
       ),
     },
     {
+      title: "Team Names",
+      body: (
+        <>
+          Korea University&rsquo;s <b>Endfield</b> is listed as
+          &ldquo;Endfield&rdquo; in Seoul and as &ldquo;EndField&rdquo; in
+          Danang. This list considers them the same team, since only the casing
+          differs, but the team may be disqualified under rule A1.
+        </>
+      ),
+    },
+    {
       title: "Institution Names",
       body: (
         <>
